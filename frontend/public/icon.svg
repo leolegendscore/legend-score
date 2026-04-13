@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b1c34"/>
+  <rect x="0" y="0" width="232" height="512" rx="112" fill="#1572ea"/>
+  <rect x="232" y="0" width="48" height="512" fill="#0f223f"/>
+  <text x="152" y="310" fill="#f3fbff" font-size="220" font-family="Segoe UI, Arial, sans-serif" font-weight="800" text-anchor="middle">4</text>
+  <text x="388" y="310" fill="#20242b" font-size="220" font-family="Segoe UI, Arial, sans-serif" font-weight="800" text-anchor="middle">0</text>
+  <text x="256" y="126" fill="#ffd44d" font-size="78" font-family="Segoe UI, Arial, sans-serif" font-weight="700" text-anchor="middle">LS</text>
+  <circle cx="256" cy="384" r="38" fill="#1d5300"/>
+  <path d="M240 355c-12 10-18 24-18 29s6 19 18 29" fill="none" stroke="#f5fbff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M272 355c12 10 18 24 18 29s-6 19-18 29" fill="none" stroke="#f5fbff" stroke-width="10" stroke-linecap="round"/>
+</svg>
